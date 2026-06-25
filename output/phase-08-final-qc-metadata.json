@@ -1,0 +1,66 @@
+{
+  "project": "video-agent-poc",
+  "phase": "phase-08-final-qc",
+  "status": "PASS",
+  "inputVideo": "./output/phase-07b-with-subtitle-synced-small.mp4",
+  "fallbackUsed": false,
+  "metadata": {
+    "duration": 24.125,
+    "resolution": "720x1264",
+    "fps": 24,
+    "videoCodec": "h264",
+    "audioCodec": "aac",
+    "audioSampleRate": 48000,
+    "hasAudio": true,
+    "streamCount": 2,
+    "attachedPictureStream": false,
+    "bitrate": 2367204
+  },
+  "previewFrames": [
+    {
+      "file": "./output/phase-08-preview-frames/t001.png",
+      "timestamp": "00:00:01",
+      "purpose": "general"
+    },
+    {
+      "file": "./output/phase-08-preview-frames/t025.png",
+      "timestamp": "25% duration",
+      "purpose": "general"
+    },
+    {
+      "file": "./output/phase-08-preview-frames/t050.png",
+      "timestamp": "50% duration",
+      "purpose": "general"
+    },
+    {
+      "file": "./output/phase-08-preview-frames/t075.png",
+      "timestamp": "75% duration",
+      "purpose": "general"
+    },
+    {
+      "file": "./output/phase-08-preview-frames/tend1.png",
+      "timestamp": "duration - 1s",
+      "purpose": "general"
+    },
+    {
+      "file": "./output/phase-08-preview-frames/sub205.png",
+      "timestamp": "00:00:20.500",
+      "purpose": "subtitle visual check"
+    }
+  ],
+  "checks": {
+    "resolutionOk": true,
+    "fpsOk": true,
+    "videoCodecOk": true,
+    "audioCodecOk": true,
+    "audioPresent": true,
+    "attachedPictureAbsent": true,
+    "subtitleReadable": true,
+    "subtitleNotClipped": true,
+    "avSyncOk": true
+  },
+  "warnings": [
+    "Small muxing difference between overall duration and audio stream duration."
+  ],
+  "recommendedNextAction": "publish_or_archive"
+}

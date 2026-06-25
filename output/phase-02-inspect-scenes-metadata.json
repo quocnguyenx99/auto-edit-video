@@ -1,0 +1,295 @@
+{
+  "project": "video-agent-poc",
+  "phase": "phase-02-inspect-scenes",
+  "status": "PASS_WITH_WARNING",
+  "inputScenes": [
+    {
+      "index": 1,
+      "file": "./input/scene-1.mp4",
+      "exists": true,
+      "duration": 10.041667,
+      "resolution": "720x1264",
+      "displayResolution": "720x1264",
+      "fps": 24,
+      "mcpDetailedFps": 90000,
+      "videoCodec": "h264",
+      "audioCodec": "aac",
+      "audioSampleRate": 48000,
+      "hasAudio": true,
+      "rotation": 0,
+      "aspectRatio": "45:79",
+      "bitrate": 9285658,
+      "streams": {
+        "mainVideoStream": {
+          "index": 0,
+          "codec": "h264",
+          "resolution": "720x1264",
+          "fps": 24,
+          "bitRate": 9081700
+        },
+        "audioStream": {
+          "index": 1,
+          "codec": "aac",
+          "sampleRate": 48000,
+          "channels": 2,
+          "channelLayout": "stereo",
+          "bitRate": 128289
+        },
+        "attachedPictureStream": {
+          "index": 2,
+          "codec": "mjpeg",
+          "resolution": "720x1264",
+          "fps": 90000,
+          "attachedPic": true
+        },
+        "unusualStreams": []
+      },
+      "warnings": [
+        "MCP detailed FPS reported as 90000 because of attached picture stream.",
+        "Use ffprobe main video stream FPS 24 for render and merge decisions."
+      ],
+      "needsResizeOrCanvas": false
+    },
+    {
+      "index": 2,
+      "file": "./input/scene-2.mp4",
+      "exists": true,
+      "duration": 10.041667,
+      "resolution": "720x1264",
+      "displayResolution": "720x1264",
+      "fps": 24,
+      "mcpDetailedFps": 90000,
+      "videoCodec": "h264",
+      "audioCodec": "aac",
+      "audioSampleRate": 48000,
+      "hasAudio": true,
+      "rotation": 0,
+      "aspectRatio": "45:79",
+      "bitrate": 7610857,
+      "streams": {
+        "mainVideoStream": {
+          "index": 0,
+          "codec": "h264",
+          "resolution": "720x1264",
+          "fps": 24,
+          "bitRate": 7410701
+        },
+        "audioStream": {
+          "index": 1,
+          "codec": "aac",
+          "sampleRate": 48000,
+          "channels": 2,
+          "channelLayout": "stereo",
+          "bitRate": 128307
+        },
+        "attachedPictureStream": {
+          "index": 2,
+          "codec": "mjpeg",
+          "resolution": "720x1264",
+          "fps": 90000,
+          "attachedPic": true
+        },
+        "unusualStreams": []
+      },
+      "warnings": [
+        "MCP detailed FPS reported as 90000 because of attached picture stream.",
+        "Use ffprobe main video stream FPS 24 for render and merge decisions."
+      ],
+      "needsResizeOrCanvas": false
+    },
+    {
+      "index": 3,
+      "file": "./input/scene-3.mp4",
+      "exists": true,
+      "duration": 10.041667,
+      "resolution": "400x736",
+      "displayResolution": "400x736",
+      "fps": 24,
+      "mcpDetailedFps": 90000,
+      "videoCodec": "h264",
+      "audioCodec": "aac",
+      "audioSampleRate": 48000,
+      "hasAudio": true,
+      "rotation": 0,
+      "aspectRatio": "25:46",
+      "bitrate": 2552839,
+      "streams": {
+        "mainVideoStream": {
+          "index": 0,
+          "codec": "h264",
+          "resolution": "400x736",
+          "fps": 24,
+          "bitRate": 2399254
+        },
+        "audioStream": {
+          "index": 1,
+          "codec": "aac",
+          "sampleRate": 48000,
+          "channels": 2,
+          "channelLayout": "stereo",
+          "bitRate": 128099
+        },
+        "attachedPictureStream": {
+          "index": 2,
+          "codec": "mjpeg",
+          "resolution": "400x736",
+          "fps": 90000,
+          "attachedPic": true
+        },
+        "unusualStreams": []
+      },
+      "warnings": [
+        "MCP detailed FPS reported as 90000 because of attached picture stream.",
+        "Use ffprobe main video stream FPS 24 for render and merge decisions.",
+        "Resolution and aspect ratio differ from scene-1 and scene-2."
+      ],
+      "needsResizeOrCanvas": true
+    },
+    {
+      "index": 4,
+      "file": "./input/scene-4.mp4",
+      "exists": false,
+      "duration": 0,
+      "resolution": "",
+      "displayResolution": "",
+      "fps": 0,
+      "mcpDetailedFps": 0,
+      "videoCodec": "",
+      "audioCodec": "",
+      "audioSampleRate": 0,
+      "hasAudio": false,
+      "rotation": 0,
+      "aspectRatio": "",
+      "bitrate": 0,
+      "streams": {},
+      "warnings": [
+        "Missing file."
+      ],
+      "needsResizeOrCanvas": false
+    },
+    {
+      "index": 5,
+      "file": "./input/scene-5.mp4",
+      "exists": false,
+      "duration": 0,
+      "resolution": "",
+      "displayResolution": "",
+      "fps": 0,
+      "mcpDetailedFps": 0,
+      "videoCodec": "",
+      "audioCodec": "",
+      "audioSampleRate": 0,
+      "hasAudio": false,
+      "rotation": 0,
+      "aspectRatio": "",
+      "bitrate": 0,
+      "streams": {},
+      "warnings": [
+        "Missing file."
+      ],
+      "needsResizeOrCanvas": false
+    },
+    {
+      "index": 6,
+      "file": "./input/scene-6.mp4",
+      "exists": false,
+      "duration": 0,
+      "resolution": "",
+      "displayResolution": "",
+      "fps": 0,
+      "mcpDetailedFps": 0,
+      "videoCodec": "",
+      "audioCodec": "",
+      "audioSampleRate": 0,
+      "hasAudio": false,
+      "rotation": 0,
+      "aspectRatio": "",
+      "bitrate": 0,
+      "streams": {},
+      "warnings": [
+        "Missing file."
+      ],
+      "needsResizeOrCanvas": false
+    },
+    {
+      "index": 7,
+      "file": "./input/scene-7.mp4",
+      "exists": false,
+      "duration": 0,
+      "resolution": "",
+      "displayResolution": "",
+      "fps": 0,
+      "mcpDetailedFps": 0,
+      "videoCodec": "",
+      "audioCodec": "",
+      "audioSampleRate": 0,
+      "hasAudio": false,
+      "rotation": 0,
+      "aspectRatio": "",
+      "bitrate": 0,
+      "streams": {},
+      "warnings": [
+        "Missing file."
+      ],
+      "needsResizeOrCanvas": false
+    },
+    {
+      "index": 8,
+      "file": "./input/scene-8.mp4",
+      "exists": false,
+      "duration": 0,
+      "resolution": "",
+      "displayResolution": "",
+      "fps": 0,
+      "mcpDetailedFps": 0,
+      "videoCodec": "",
+      "audioCodec": "",
+      "audioSampleRate": 0,
+      "hasAudio": false,
+      "rotation": 0,
+      "aspectRatio": "",
+      "bitrate": 0,
+      "streams": {},
+      "warnings": [
+        "Missing file."
+      ],
+      "needsResizeOrCanvas": false
+    }
+  ],
+  "summary": {
+    "sceneCount": 3,
+    "allExist": false,
+    "totalDuration": 30.125001,
+    "sameMainFps": true,
+    "sameResolution": false,
+    "missingAudioScenes": [],
+    "resizeOrCanvasScenes": [
+      "./input/scene-3.mp4"
+    ],
+    "attachedPictureScenes": [
+      "./input/scene-1.mp4",
+      "./input/scene-2.mp4",
+      "./input/scene-3.mp4"
+    ],
+    "missingScenes": [
+      "./input/scene-4.mp4",
+      "./input/scene-5.mp4",
+      "./input/scene-6.mp4",
+      "./input/scene-7.mp4",
+      "./input/scene-8.mp4"
+    ]
+  },
+  "recommendedOutput": {
+    "resolution": "720x1264",
+    "fps": 24,
+    "videoCodec": "h264",
+    "audioCodec": "aac",
+    "normalizeAudio": true,
+    "createSubtitle": false
+  },
+  "nextSteps": [
+    "Phase 3 trim speed test",
+    "Phase 4 prepare/normalize scenes",
+    "Phase 5 merge no subtitle"
+  ]
+}

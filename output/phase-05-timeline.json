@@ -1,0 +1,52 @@
+{
+  "project": "video-agent-poc",
+  "phase": "phase-05-merge",
+  "output": "./output/phase-05-final-no-subtitle.mp4",
+  "timeline": [
+    {
+      "sceneIndex": 1,
+      "sourcePreparedFile": "./temp/scene-1-prepared.mp4",
+      "timelineStart": 0,
+      "timelineEnd": 10.041667,
+      "duration": 10.041667,
+      "resolution": "720x1264",
+      "warning": null
+    },
+    {
+      "sceneIndex": 2,
+      "sourcePreparedFile": "./temp/scene-2-prepared.mp4",
+      "timelineStart": 10.041667,
+      "timelineEnd": 20.083334,
+      "duration": 10.041667,
+      "resolution": "720x1264",
+      "warning": null
+    },
+    {
+      "sceneIndex": 3,
+      "sourcePreparedFile": "./temp/scene-3-prepared.mp4",
+      "timelineStart": 20.083334,
+      "timelineEnd": 30.125001,
+      "duration": 10.041667,
+      "resolution": "720x1264",
+      "warning": null
+    }
+  ],
+  "summary": {
+    "preparedSceneCount": 3,
+    "missingScenes": [
+      "./input/scene-4.mp4",
+      "./input/scene-5.mp4",
+      "./input/scene-6.mp4",
+      "./input/scene-7.mp4",
+      "./input/scene-8.mp4"
+    ],
+    "expectedDuration": 30.125001,
+    "finalDuration": 30.145996,
+    "resolution": "720x1264",
+    "fps": 24,
+    "videoCodec": "h264",
+    "audioCodec": "aac",
+    "hasAudio": true,
+    "attachedPictureStream": false
+  }
+}

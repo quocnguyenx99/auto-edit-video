@@ -1,0 +1,10 @@
+[2026-06-24T23:35:29.998Z] A. Scan scenes
+[2026-06-24T23:35:29.998Z] B. Inspect with ffprobe
+[2026-06-24T23:35:30.102Z] C. Prepare scenes
+[2026-06-24T23:35:37.937Z] D. Merge scenes
+[2026-06-24T23:35:38.068Z] E. Speed
+[2026-06-24T23:35:43.552Z] F. Transcribe
+[2026-06-24T23:35:49.536Z] G. Subtitle sync
+[2026-06-24T23:35:49.539Z] H. Burn subtitle
+[2026-06-24T23:35:55.070Z] J. QC
+[2026-06-24T23:35:56.395Z] K. Export final

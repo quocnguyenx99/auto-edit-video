@@ -1,0 +1,7 @@
+1
+00:00:00,000 --> 00:00:20,280
+We move tonight.
+
+2
+00:00:20,280 --> 00:00:22,280
+The rain won't last forever.

@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  font-family: theme("fontFamily.sans");
+  background: #091017;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.studio-input {
+  @apply w-full rounded-xl border border-line/70 bg-black/15 px-3 py-2 text-sm text-slate-100 outline-none transition placeholder:text-slate-500 focus:border-accent/50;
+}
+
+.panel-shell {
+  @apply rounded-[20px] border border-line/80 bg-panel/95 p-3 shadow-studio;
+}
